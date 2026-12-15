@@ -20,6 +20,7 @@
     { "source": "/blog/:path*", "destination": "https://app.whogoes.co/blog/:path*" },
     { "source": "/events", "destination": "https://app.whogoes.co/events" },
     { "source": "/events/:path*", "destination": "https://app.whogoes.co/events/:path*" },
+    { "source": "/side-events", "destination": "https://app.whogoes.co/side-events" },
     { "source": "/compare", "destination": "https://app.whogoes.co/compare" },
     { "source": "/compare/:path*", "destination": "https://app.whogoes.co/compare/:path*" },
     { "source": "/_next/:path*", "destination": "https://app.whogoes.co/_next/:path*" },
